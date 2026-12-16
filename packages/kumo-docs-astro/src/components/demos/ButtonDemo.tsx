@@ -16,7 +16,7 @@ export function ButtonBasicDemo() {
 }
 
 export function ButtonPrimaryDemo() {
-  return <Button variant="primary">Primary</Button>;
+  return <Button variant="destructive">Primary</Button>;
 }
 
 export function ButtonSecondaryDemo() {
